@@ -17,9 +17,12 @@
       "dest": "server.js"
     },
     {
+      "src": "/assets/(.*)",
+      "dest": "frontend/dist/assets/$1"
+    },
+    {
       "src": "/(.*)",
-      "dest": "frontend/$1",
-      "continue": true
+      "dest": "frontend/dist/index.html"
     }
   ]
 }
